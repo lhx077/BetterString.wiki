@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[English](docs/README_en) | [简体中文](docs/README_zh)
+[English](docs/README_EN) | [简体中文](docs/README_ZH)
 
 </div>
 
